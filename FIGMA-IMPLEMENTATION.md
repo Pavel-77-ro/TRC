@@ -26,13 +26,13 @@ media templates, rather than additional website routes.
 
 `public/design` contains original raster assets and SVGs exported from the
 source vector geometry, including the shirt, logo, tower and embroidery motif.
-`hero.mp4` is the source video transcoded to 1280 px H.264 with the original
-AAC audio restored and fast-start metadata (about 54 MB instead of 223 MB).
-Playback starts muted; separate buttons control playback and sound. A poster is shown
-before playback. Images below the hero load lazily.
+`hero.mp4` uses the full TRC 2026 film with H.264 video, stereo AAC audio
+and fast-start metadata. Playback starts muted with a sound toggle. A WebP
+poster shows the first frame. Reduced-motion users start playback manually.
+Images below the hero load lazily.
 
 The favicon (`public/favicon/trc.svg`) reuses the tower geometry from the new
-logo. The hero overlay opacity is 58% so more of the footage remains visible.
+logo. The hero uses the 80% ink overlay and a dotted pattern.
 
 ### Brunch image
 
