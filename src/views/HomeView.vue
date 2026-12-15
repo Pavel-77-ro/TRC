@@ -40,7 +40,8 @@ const partners = [
   ['craciun', 'Crăciun Trade', 'https://craciuntrade.ro/'],
   ['endurance', 'Endurance', 'https://endurancepro.ro/'],
   ['endmaze', 'Endmaze', null, 'svg'],
-  ['partner-wordmark', 'Cristian Simina', null, 'svg']
+  ['partner-wordmark', 'Cristian Simina', null, 'svg'],
+  ['kadenza', 'Kadenza', 'https://app.kadenza.pro/', 'svg']
 ];
 const institutions = [
   ['ocol', 'Ocolul Silvic Izvorul Florii', 'https://osizvorulflorii.ro/'],
@@ -62,9 +63,6 @@ const institutions = [
       </div>
       <p class="trc-hero-description">{{ content.description }}</p>
       <RouterLink class="trc-button" to="/inregistrare">Inscrieri</RouterLink>
-      <a class="trc-scroll" href="#kit" aria-label="Descoperă competiția"
-        ><img src="/design/scroll.svg" alt=""
-      /></a>
     </div>
   </section>
   <section id="kit" class="trc-section trc-kit">
@@ -145,7 +143,7 @@ const institutions = [
   <section class="trc-section trc-dark trc-faq">
     <div class="trc-wrap trc-split">
       <div class="trc-copy">
-        <h2>Frequently <br />Asked <br />Questions</h2>
+        <h2>Frequently Asked Questions</h2>
         <p>{{ content.faqDescription }}</p>
       </div>
       <div class="trc-questions">
@@ -170,7 +168,7 @@ const institutions = [
           <a href="https://primariaturnurosu.ro/" target="_blank" rel="noopener noreferrer"
             ><img
               class="trc-institution"
-              src="/design/primarie.png"
+              src="/design/primarie-transparent.png"
               alt="Primăria Turnu Roșu"
               loading="lazy"
           /></a>
@@ -203,7 +201,11 @@ const institutions = [
             :href="item[2] || undefined"
             :target="item[2] ? '_blank' : undefined"
             rel="noopener noreferrer"
-            ><img :src="`/design/${item[0]}.${item[3] || 'png'}`" :alt="item[1]" loading="lazy"
+            ><img
+              :class="`trc-partner-${item[0]}`"
+              :src="`/design/${item[0]}.${item[3] || 'png'}`"
+              :alt="item[1]"
+              loading="lazy"
           /></component>
         </div>
         <p class="trc-thanks">{{ content.thanks }}</p>
