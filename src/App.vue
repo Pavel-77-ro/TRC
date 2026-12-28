@@ -92,7 +92,7 @@ function top() {
       <div class="trc-footer-bottom">
         <a href="https://clubmontan.ro/"
           >Copyright © 2026 Club Sportiv Montan Sibiu – CSMS. Toate drepturile rezervate.</a
-        ><button type="button" @click="top" aria-label="Înapoi sus">
+        ><button v-if="route.name !== 'home'" type="button" @click="top" aria-label="Înapoi sus">
           <span>Înapoi sus</span><img src="/design/arrow-up.svg" alt="" />
         </button>
       </div>

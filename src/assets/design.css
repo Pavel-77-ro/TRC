@@ -100,6 +100,7 @@ a {
 }
 .trc-hero {
   position: relative;
+  --hero-inset: max(40px, calc((100% - 1200px) / 2));
   min-height: 1024px;
   color: var(--trc-paper);
   overflow: hidden;
@@ -174,29 +175,11 @@ a {
   line-height: 24px;
   margin-bottom: 48px;
 }
-.trc-scroll {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-left: 8px;
-  padding: 10px;
-}
-.trc-scroll img {
-  width: 32px;
-  height: 48px;
-  object-fit: contain;
-  animation: trc-scroll 2s ease-in-out infinite;
-}
-@keyframes trc-scroll {
-  50% {
-    transform: translateY(8px);
-  }
-}
 .trc-video-controls {
   align-items: center;
   position: absolute;
-  bottom: 64px;
-  right: max(40px, calc((100% - 1200px) / 2));
+  bottom: 48px;
+  right: calc(var(--hero-inset) + 48px);
   z-index: 2;
   display: flex;
   gap: 8px;
@@ -212,10 +195,10 @@ a {
   font-size: 16px;
   line-height: 1;
   cursor: pointer;
-  border: 1px solid #fff8;
+  border: 1px solid white;
   border-radius: 50%;
   color: white;
-  background: #1d171488;
+  background: transparent;
 }
 .trc-section {
   padding: 128px 0;
@@ -468,6 +451,11 @@ a {
   grid-column: 2;
   text-align: center;
 }
+.trc-footer-bottom > a:only-child {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding-inline: 48px;
+}
 .trc-footer-bottom button {
   display: inline-flex;
   align-items: center;
@@ -572,23 +560,26 @@ a {
     margin-top: 12px;
   }
   .trc-hero {
-    min-height: 850px;
+    min-height: 720px;
   }
   .trc-hero-content {
-    padding-top: 180px;
-    padding-bottom: 96px;
+    padding-top: 120px;
+    padding-bottom: 106px;
   }
   .trc-hero h1 {
     font-size: clamp(64px, 12.5vw, 100px);
-    line-height: 0.95;
+    line-height: 0.9375;
     letter-spacing: -0.05em;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
   }
   .trc-date {
     font-size: clamp(32px, 6vw, 48px);
+    line-height: 44px;
+    margin-bottom: 24px;
   }
   .trc-countdown {
-    padding: 20px 0;
+    padding: 10px 0;
+    margin-bottom: 24px;
   }
   .trc-countdown strong {
     font-size: 32px;
@@ -598,11 +589,11 @@ a {
     font-size: 12px;
   }
   .trc-hero-description {
-    margin-bottom: 32px;
+    margin-bottom: 24px;
   }
   .trc-video-controls {
     right: 20px;
-    bottom: 20px;
+    bottom: 38px;
   }
   .trc-section {
     padding: 64px 0;

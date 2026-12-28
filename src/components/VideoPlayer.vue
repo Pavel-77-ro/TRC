@@ -36,7 +36,7 @@ onUnmounted(() => preference?.removeEventListener('change', syncPreference));
     <source src="/design/hero.mp4?v=trc2026" type="video/mp4" />
   </video>
   <div class="trc-hero-shade" aria-hidden="true"></div>
-  <div class="trc-video-controls" role="group" aria-label="Controale video și navigare">
+  <div class="trc-video-controls" role="group" aria-label="Controale video">
     <button
       class="trc-video-control"
       type="button"
@@ -54,8 +54,5 @@ onUnmounted(() => preference?.removeEventListener('change', syncPreference));
     >
       <i :class="muted ? 'fas fa-volume-xmark' : 'fas fa-volume-high'" aria-hidden="true"></i>
     </button>
-    <a class="trc-scroll" href="#kit" aria-label="Descoperă competiția">
-      <img src="/design/scroll.svg" alt="" />
-    </a>
   </div>
 </template>
