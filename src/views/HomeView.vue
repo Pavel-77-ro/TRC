@@ -2,6 +2,7 @@
 import { ref, onMounted, onUnmounted } from 'vue';
 import { RouterLink } from 'vue-router';
 import VideoPlayer from '@/components/VideoPlayer.vue';
+import HomeScroll from '@/components/HomeScroll.vue';
 import content from '@/data/design.json';
 const remaining = ref([0, 0, 0, 0]);
 const labels = ['zile', 'ore', 'minute', 'secunde'];
@@ -50,7 +51,7 @@ const institutions = [
 ];
 </script>
 <template>
-  <section class="trc-hero" aria-labelledby="hero-title">
+  <section id="hero" class="trc-hero" aria-labelledby="hero-title" tabindex="-1">
     <VideoPlayer />
     <div class="trc-wrap trc-hero-content">
       <h1 id="hero-title">Turnu Rosu<br />Challenge</h1>
@@ -64,8 +65,9 @@ const institutions = [
       <p class="trc-hero-description">{{ content.description }}</p>
       <RouterLink class="trc-button" to="/inregistrare">Inscrieri</RouterLink>
     </div>
+    <HomeScroll />
   </section>
-  <section id="kit" class="trc-section trc-kit">
+  <section id="kit" class="trc-section trc-kit" tabindex="-1">
     <div class="trc-wrap trc-split trc-image-first">
       <img
         class="trc-kit-image"
